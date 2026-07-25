@@ -1,0 +1,1 @@
+document.querySelectorAll('a.btn').forEach(b=>b.addEventListener('click',()=>console.log('CTA clicked')));
